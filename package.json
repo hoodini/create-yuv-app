@@ -1,0 +1,49 @@
+{
+  "name": "create-yuv-app",
+  "version": "1.0.0",
+  "description": "CLI tool to create Next.js apps with Clerk authentication, Shadcn/ui, and TypeScript",
+  "bin": {
+    "create-yuv-app": "./index.js"
+  },
+  "keywords": [
+    "nextjs",
+    "clerk",
+    "shadcn-ui",
+    "typescript",
+    "boilerplate",
+    "cli",
+    "scaffold"
+  ],
+  "author": {
+    "name": "Yuval Avidani",
+    "email": "yuval@yuv.ai",
+    "url": "https://yuv.ai"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/hoodini/create-yuv-app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoodini/create-yuv-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hoodini/create-yuv-app/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
