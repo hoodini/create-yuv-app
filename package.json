@@ -1,6 +1,6 @@
 {
   "name": "create-yuv-app",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create a new Next.js + Bun app with one command",
   "type": "module",
   "bin": {
